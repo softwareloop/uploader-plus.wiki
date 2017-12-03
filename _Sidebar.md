@@ -1,0 +1,6 @@
+* [Home](https://github.com/softwareloop/uploader-plus/wiki)
+* [Installation](https://github.com/softwareloop/uploader-plus/wiki/Installation)
+* [Configuration](https://github.com/softwareloop/uploader-plus/wiki/Configuration)
+* [Working with custom content types](https://github.com/softwareloop/uploader-plus/wiki/Working-with-custom-content-types)
+* [Compatibility tests](https://github.com/softwareloop/uploader-plus/wiki/Compatibility-tests)
+* [Working with Maven](https://github.com/softwareloop/uploader-plus/wiki/Working-with-Maven)
