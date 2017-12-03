@@ -4,7 +4,7 @@ If document management systems (DMS) like Alfresco didn't exist, we'd be storing
 
 But while file-systems are certainly good at storing, it is not so obvious that they are good at searching, classifying, reporting and policy-enforcing, especially when the number of documents is high. In contrast, this is where a DMS can make a difference.
 
-The DMS advantage is largely based on its ability to handle different content types and the associated metadata. When you have thousands of documents, being able to search for those of type “invoce” with certain metadata for “year”, “supplier”, “buyer” or “department” is a definite plus.
+The DMS advantage is largely based on its ability to handle different content types and the associated metadata. When you have thousands of documents, being able to search for those of type "invoce" with certain metadata for "year", "supplier", "buyer" or "department" is a definite plus.
 
 A document without type or metadata is difficult to search and will tend to get lost in the multitude of other documents. For this reason, organisations want documents to have a type and some metadata at the earliest, ideally as soon as the documents enters the DMS.
 
