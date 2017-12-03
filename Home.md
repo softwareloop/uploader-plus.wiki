@@ -16,7 +16,7 @@ The project is hosted on GitHub and is licensed under the LGPL.
 
 Uploader-plus is an enhancement of the standard uploader and integrates perfectly in Alfresco’s user interfaces.
 
-Alfresco uploader-plus: upload dialog
+![Alfresco uploader-plus: upload dialog](images/home/upload-main-620x403.png)
 
 For maximum compatibility the plugin supports the three upload variants (Flash, HTML and drag-and-drop) in both single and multiple upload modes.
 
@@ -24,30 +24,30 @@ For maximum compatibility the plugin supports the three upload variants (Flash, 
 
 For each document to upload, the plugin prompts for a type and the associated metadata. Fields are subject to validation. It is NOT possible for a user to upload a document without metadata or with incorrect values.
 
-Alfresco uploader-plus: metadata form
+![Alfresco uploader-plus: metadata form](images/home/upload-metadata-620x494.png)
 
 ## Content type selection
 
 The user is offered a list of allowed content types for the destination folder. Different folders can have different allowed content types. One folder could allow only marketing documents while another could allow only HR documents. The rules are configurable from an admin interface as explained in the following section.
 
-Alfresco uploader-plus: content type selection
+![Alfresco uploader-plus: content type selection](images/home/upload-content-type-sel.png)
 
 ## Admin interface
 
 The plugin adds a new item in Share’s admin tools. The admin interface allows to manage the upload folders and their associated content types.
 
-Alfresco uploader-plus: admin interface
+![Alfresco uploader-plus: admin interface](images/home/upload-admin-620x265.png)
 
 An upload folder can be any folder in the repository, typically a folder in a Share site.
 
-Alfresco uploader-plus: admin selection of folder
+![Alfresco uploader-plus: admin selection of folder](images/home/upload-admin-select-folder.png)
 
 The administrator can pick the allowed types from a list of all the content types in the system.
 
-Alfresco uploader-plus: admin selection of allowed types
+![Alfresco uploader-plus: admin selection of allowed types](images/home/upload-admin-select-types.png)
 
 ## Translations
 
 Uploader-plus supports English, Italian and Brazilian Portuguese out of the box and can be translated into other languages easily.
 
-Alfresco uploader-plus: translation in Italian
+![Alfresco uploader-plus: translation in Italian](images/home/upload-i18n.png)
