@@ -54,7 +54,7 @@ Repeat the procedure to define as many upload folders as you need. By hovering
 on an item, the links to "Edit" and "Delete" will appear: these allow you to
 modify your list of upload folders.
 
-##Testing an upload folder
+## Testing an upload folder
 
 From the admin panel, click on the path of an upload folder to view it in the
 repository browser. Alternatively navigate to the upload folder from a site's
@@ -79,14 +79,14 @@ brings a form with three properties: name, title and description.
 Enter the values for the form and click on Ok. If multiple documents are
 uploaded, you'll be prompted for metadata for each individual document.
 
-* "Upload folders" vs. regular folders
+## "Upload folders" vs. regular folders
 
 The upload folders you configure in the admin panel will use the enhanced
 uploader, prompting for type and metadata. Any other folders are considered
 regular folders and the standard uploader will be used for them (with no
 prompting for type or metadata).
 
-* Further reading
+## Further reading
 
 Another page of this documentation shows how to
 [use uploader-plus with custom types](Working-with-custom-content-types),
