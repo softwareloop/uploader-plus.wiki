@@ -88,4 +88,4 @@ More information on installing amps can be found in the community wiki.
 After the installation, you can read about the [[Configuration]].
 
 If you use Maven and the Maven Alfresco SDK, you can 
-[include uploader-plus as a dependency](Working-with-Maven).
+[include uploader-plus as a dependency](Working with Maven).

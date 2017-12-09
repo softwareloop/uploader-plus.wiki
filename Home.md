@@ -85,6 +85,6 @@ This project wiki contains further documentation pages:
 
 * [[Installation]]
 * [[Configuration]]
-* [[Working-with-custom-content-types]]
-* [[Compatibility-tests]]
-* [[Working-with-Maven]]
+* [[Working with custom content types]]
+* [[Compatibility tests]]
+* [[Working with Maven]]
