@@ -89,5 +89,5 @@ prompting for type or metadata).
 ## Further reading
 
 Another page of this documentation shows how to
-[use uploader-plus with custom types](Working with custom content types),
+[use uploader-plus with custom types](Working-with-custom-content-types),
  tapping into the capabilities of Alfresco's forms engine.
