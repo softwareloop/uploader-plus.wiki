@@ -4,7 +4,7 @@ metadata.
 
 An interesting feature of the plugin is that different folders can be configured
 to allow different content types. Configuring which content types are allowed in
-which folders is the administrator's main task, as we'll see in this post.
+which folders is the administrator's main task, as we'll see in this page.
 
 ## Configuring an upload folder
 

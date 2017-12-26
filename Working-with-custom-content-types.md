@@ -6,13 +6,12 @@ Alfresco installation. Not much work left for us to do other than just use it!
 But if you're interested in metadata during the upload, cm:content is certainly
 too generic and you're probably already looking at custom content types (like
 "invoice", "order", "appraisal" or "record") that make more sense in your
-application domain. In this post I'll show how to setup a form for this kind
+application domain. In this page we'll see how to setup a form for this kind
 of content.
 
 ## Step 1: install the example content model
 
-To use a content model that both you and I can refer to, I recommend that you
-install the sample HR content model found in Alfresco Workdesk:
+For clarity, we're going to use the sample HR content model found in Alfresco Workdesk:
 
 * download [Alfresco Workdesk community 4.2.0-2014-06-30](http://wiki.alfresco.com/wiki/Community_file_list_5.0.a)
 * unzip the file
@@ -23,7 +22,7 @@ install the sample HR content model found in Alfresco Workdesk:
 
 The model will be installed in
 `tomcat/shared/classes/alfresco/extension/workdeskHRContentModel.xml` of your
-Alfresco installation. In this post I'm going to use "owd:hrdocument", one of
+Alfresco installation. In this page we're going to use "owd:hrdocument", one of
 the provided content types.
 
 ## Step 2: set up an upload folder
