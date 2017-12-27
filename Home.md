@@ -1,4 +1,4 @@
-## Uploader-plus: an Alfresco uploader that prompts for metadata
+# Uploader-plus: an Alfresco uploader that prompts for metadata
 
 If document management systems (DMS) like Alfresco didn't exist, we'd be storing
 documents on a file-system. The practice of having a shared Z: drive is still
