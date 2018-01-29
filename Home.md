@@ -55,6 +55,14 @@ section.
 
 ![Alfresco uploader-plus: content type selection](images/home/upload-content-type-sel.png)
 
+## Multiple uploads
+
+When multiple files are uploaded together, the plugin gives the user the ability
+to "apply the same metadata set to all files", rather than re-typing the
+metadata for each file.
+
+![Alfresco uploader-plus: multiple upload](images/home/upload-multiple-documents.png)
+
 ## Admin interface
 
 The plugin adds a new item in Share's admin tools. The admin interface allows to
