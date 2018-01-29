@@ -9,6 +9,12 @@ too generic and you're probably already looking at custom content types (like
 application domain. In this page we'll see how to setup a form for this kind
 of content.
 
+Note: the procedure described in step 1 will probably not work with
+recent versions of Alfresco. Alfresco Workdesk used to be compatible
+with Alfresco 4.2.x but hasn't been maintained since. The reference
+to Alfresco Workdesk is left for consistency with the description and
+the screenshots. In your tests, please use a different content model.
+
 ## Step 1: install the example content model
 
 For clarity, we're going to use the sample HR content model found in Alfresco Workdesk:
