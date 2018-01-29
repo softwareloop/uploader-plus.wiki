@@ -1,58 +1,41 @@
-There are at least three major
-Alfresco versions (4.0.x, 4.2.x and 5.0.x) that people use and four browsers
-types (IE, Chrome, FF, Safari), not to mention Internet Explorer's various
-versions. Also Alfresco's uploader has three "flavours": flash, plain HTML,
-HTML5. The combinations are endless. This page will provide a high-level summary
-of what works and what doesn't. If you find a problem with a specific
-version/environment, please 
-[open an issue on GitHub](https://github.com/softwareloop/uploader-plus/issues).
+The following table summarises the compatibility of different versions of Alfresco with different versions of uploader-plus.
 
-## Tests with different versions of Alfresco
+| Alfresco version | uploader-plus v1.2 | uploader-plus v1.6-SNAPSHOT |
+| --- | :---: | :---: |
+| 4.0.e  | N | |
+| 4.2.a  | N | |
+| 4.2.b  |   | |
+| 4.2.c  |   | |
+| 4.2.d  | Y | |
+| 4.2.e  | Y | |
+| 4.2.f  | Y | |
+| 5.0.a  | Y | |
+| 5.0.b  | Y | |
+| 5.0.c  | Y | |
+| 5.0.d  |   | |
+| 201602 |   | |
+| 201604 |   | |
+| 201605 |   | |
+| 201612 |   | |
+| 201701 |   | |
+| 201702 |   | |
+| 201704 |   | |
+| 201707 |   | |
 
-4.0.e: Not compatible. My scripts import some FreeMarker templates that were not
-available in that version.
+Results are reported as follows:
 
-4.2.a: Not compatible. Some problems with client-side components, see
-[issue #60](https://github.com/softwareloop/uploader-plus/issues/60)
+* (blank): not tested
+* Y: tested, compatible
+* N: tested, incompatible
 
-4.2.b: Not tested
+## General philosophy regarding compatibility with Alfresco
 
-4.2.c: Not tested
+As a general philosophy, uploader-plus tries to stay compatible with the most recent versions of Alfresco, while at the same time maintaining compatibility with older versions as far back as possible.
 
-4.2.d: Tested. No problems found.
+Over the past years, Alfresco has reworked its front-end structure and API's, making it very difficult to maintain compatibility across all versions. This forces everyone to make choices and compromises.
 
-4.2.e: Not tested but very likely to work without problems.
+If you are a user of an old version of Alfresco, consult the table at the beginning of this page and pick a version of uploader-plus that is compatibile. Be aware, though, that not all the new features may be available.
 
-4.2.f: Tested. This was my reference version during implementation, so no
-problems here.
+If you are an uploader-plus contributor, develop against a recent version of Alfresco. Also try to test with as many versions of Alfresco as possible before submitting a PR.
 
-4.2 Enterprise Editions: Not tested
-
-5.0.a: Tested. No problems found.
-
-5.0.b: Tested. No problems found.
-
-5.0.c: Tested. No problems found.
-
-## Tests with different browsers
-
-Chrome: Tested, no issues.
-
-Firefox: Tested, no issues.
-
-Safari: Tested, no issues.
-
-IE8 on Win XP: Tested, no issues.
-
-IE9: Not tested but should work.
-
-IE10 on Win 8: Tested, no issues.
-
-IE11 on Win 8.1: Tested, not working because
-[unable to login to Alfresco CE](https://issues.alfresco.com/jira/browse/MNT-10378).
-
-## Conclusions
-
-Please contribute to keep this page updated as old problems are resolved or new
-ones are found. If you find a problem, please
-[open an issue on GitHub](https://github.com/softwareloop/uploader-plus/issues).
+Testing is important here and everybody can contribute! So please [open a ticket](https://github.com/softwareloop/uploader-plus/issues) if you find a problem, and collaborate to keep this page updated.
