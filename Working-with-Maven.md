@@ -1,4 +1,4 @@
-Since version 1.2, uploader-plus is available on the Maven Central repository so
+Uploader-plus is available on the Maven Central repository so
 you do not need to download it manually or compile it to use it.
 
 If you're using Maven for your Alfresco customisation project and if you want to
@@ -11,7 +11,7 @@ In your Alfresco repo project:
 <dependency>
     <groupId>com.softwareloop</groupId>
     <artifactId>uploader-plus-repo</artifactId>
-    <version>1.2</version>
+    <version>1.6</version>
 </dependency>
 ```
 
@@ -21,7 +21,7 @@ In your Share project:
 <dependency>
     <groupId>com.softwareloop</groupId>
     <artifactId>uploader-plus-surf</artifactId>
-    <version>1.2</version>
+    <version>1.6</version>
 </dependency>
 ```
 
