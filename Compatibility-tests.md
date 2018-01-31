@@ -1,26 +1,26 @@
 The following table summarises the compatibility of different versions of Alfresco with different versions of uploader-plus.
 
-| Alfresco version | uploader-plus v1.2 | uploader-plus v1.6-SNAPSHOT |
+| Alfresco version | uploader-plus v1.2 | uploader-plus v1.6 |
 | --- | :---: | :---: |
-| 4.0.e  | N | |
-| 4.2.a  | N | |
-| 4.2.b  |   | |
-| 4.2.c  |   | |
-| 4.2.d  | Y | |
-| 4.2.e  | Y | |
-| 4.2.f  | Y | |
-| 5.0.a  | Y | |
-| 5.0.b  | Y | |
-| 5.0.c  | Y | |
-| 5.0.d  |   | |
-| 201602 |   | |
-| 201604 |   | |
-| 201605 |   | |
-| 201612 |   | |
-| 201701 |   | |
-| 201702 |   | |
-| 201704 |   | |
-| 201707 |   | |
+| 4.0.e  | N |   |
+| 4.2.a  | N |   |
+| 4.2.b  |   |   |
+| 4.2.c  |   |   |
+| 4.2.d  | Y |   |
+| 4.2.e  | Y |   |
+| 4.2.f  | Y |   |
+| 5.0.a  | Y |   |
+| 5.0.b  | Y |   |
+| 5.0.c  | Y | N |
+| 5.0.d  |   | Y |
+| 201602 |   | Y |
+| 201604 |   | Y |
+| 201605 |   | Y |
+| 201612 |   | Y |
+| 201701 |   | Y |
+| 201702 |   | Y |
+| 201704 |   | Y |
+| 201707 |   | Y |
 
 Results are reported as follows:
 
@@ -32,7 +32,7 @@ Results are reported as follows:
 
 As a general philosophy, uploader-plus tries to stay compatible with the most recent versions of Alfresco, while at the same time maintaining compatibility with older versions as far back as possible.
 
-Over the past years, Alfresco has reworked its front-end structure and API's, making it very difficult to maintain compatibility across all versions. This forces everyone to make choices and compromises.
+Over the past years, Alfresco has reworked its front-end structure and API's, making it difficult to maintain compatibility across all versions. This forces everyone to make choices and compromises.
 
 If you are a user of an old version of Alfresco, consult the table at the beginning of this page and pick a version of uploader-plus that is compatibile. Be aware, though, that not all the new features may be available.
 
