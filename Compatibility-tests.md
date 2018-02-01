@@ -12,7 +12,7 @@ The following table summarises the compatibility of different versions of Alfres
 | 5.0.a  | Y |   |
 | 5.0.b  | Y |   |
 | 5.0.c  | Y | N |
-| 5.0.d  |   | Y |
+| 5.0.d  | Y | Y |
 | 201602 |   | Y |
 | 201604 |   | Y |
 | 201605 |   | Y |
