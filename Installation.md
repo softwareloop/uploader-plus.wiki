@@ -69,15 +69,15 @@ You can verify that the installation was successful by running:
 $ java -jar bin/alfresco-mmt.jar list tomcat/webapps/alfresco.war
 Module 'uploader-plus-repo' installed in 'tomcat/webapps/alfresco.war'
    -    Title:        uploader-plus-repo
-   -    Version:      1.6.1502120927
-   -    Install Date: Thu Feb 12 14:44:05 CET 2015
+   -    Version:      1.6.1801311724
+   -    Install Date: Thu Feb 01 10:27:00 CET 2018
    -    Description:   uploader-plus AMP for Alfresco repository
 
 $ java -jar bin/alfresco-mmt.jar list tomcat/webapps/share.war
 Module 'uploader-plus-surf' installed in 'tomcat/webapps/share.war'
    -    Title:        uploader-plus-surf
-   -    Version:      1.6.1502120927
-   -    Install Date: Thu Feb 12 14:44:05 CET 2015
+   -    Version:      1.6.1801311724
+   -    Install Date: Thu Feb 01 10:27:05 CET 2018
    -    Description:   uploader-plus AMP for Alfresco Share
 ```
 
