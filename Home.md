@@ -82,8 +82,17 @@ types in the system.
 
 ## Translations
 
-Uploader-plus supports English, Italian and Brazilian Portuguese out of the box
-and can be translated into other languages easily.
+Uploader-plus supports the following languages:
+
+* English
+* Brazilian Portuguese
+* Dutch
+* German
+* Italian
+* Russian
+* Spanish
+
+More languages can be added easily.
 
 ![Alfresco uploader-plus: translation in Italian](images/home/upload-i18n.png)
 
