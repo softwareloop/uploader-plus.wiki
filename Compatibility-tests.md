@@ -1,6 +1,6 @@
 The following table summarises the compatibility of different versions of Alfresco with different versions of uploader-plus.
 
-| Alfresco version | uploader-plus v1.2 | uploader-plus v1.6 | uploader-plus v1.7 |
+| Alfresco version | uploader-plus v1.2 | uploader-plus v1.6 | uploader-plus v1.7 (work in progress) |
 | --- | :---: | :---: | :---: |
 | 4.0.e  | N |   |   |
 | 4.2.a  | N |   |   |
